@@ -1,0 +1,10 @@
+name: ara4660
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Creative Recycling & Upcycling Planner — Local creative recycling & upcycling planner with goals, tasks, deadlines and on-device reminders (ARA 4660, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4660:
+    main: src/main.cr
